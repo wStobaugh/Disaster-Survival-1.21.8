@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "disaster-simulator",
+	"version": "${version}",
+	"name": "Disaster Simulator",
+	"description": "Disaster survival party game mod!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://github.com/wStobaugh",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/disaster-simulator/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"disastersimulator.DisasterSimulator"
+		],
+		"fabric-datagen": [
+			"disastersimulator.DisasterSimulatorDataGenerator"
+		],
+      "client": [
+        "disastersimulator.DisasterSimulatorClient"
+      ]
+	},
+	"mixins": [
+		"disaster-simulator.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
